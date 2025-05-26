@@ -4,3 +4,4 @@
 - 2025-05-14: fix mint logic edge case
 - 2025-05-15: update README with setup instructions
 - 2025-05-17: configure hardhat network
+- 2025-05-26: add .env.example
