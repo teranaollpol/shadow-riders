@@ -6,3 +6,4 @@
 - 2025-05-17: configure hardhat network
 - 2025-05-26: add .env.example
 - 2025-05-31: add CI workflow
+- 2025-05-31: fix nonce handling in mint
