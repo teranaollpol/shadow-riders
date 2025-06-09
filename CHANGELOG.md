@@ -8,3 +8,4 @@
 - 2025-05-31: add CI workflow
 - 2025-05-31: fix nonce handling in mint
 - 2025-06-09: add .env.example
+- 2025-06-09: wire up wallet connect
