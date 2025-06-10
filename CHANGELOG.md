@@ -11,3 +11,4 @@
 - 2025-06-09: wire up wallet connect
 - 2025-06-09: add security notes
 - 2025-06-10: fix mint logic edge case
+- 2025-06-10: add batch mint support
