@@ -13,3 +13,4 @@
 - 2025-06-10: fix mint logic edge case
 - 2025-06-10: add batch mint support
 - 2025-06-11: add .env.example
+- 2025-06-11: add tests for the allowlist
