@@ -16,3 +16,4 @@
 - 2025-06-11: add tests for the allowlist
 - 2025-06-11: clean up unused imports
 - 2025-06-14: add batch mint support
+- 2025-06-14: tweak gas limits in config
