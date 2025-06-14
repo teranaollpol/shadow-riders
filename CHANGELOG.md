@@ -15,3 +15,4 @@
 - 2025-06-11: add .env.example
 - 2025-06-11: add tests for the allowlist
 - 2025-06-11: clean up unused imports
+- 2025-06-14: add batch mint support
