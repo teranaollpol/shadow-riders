@@ -18,3 +18,4 @@
 - 2025-06-14: add batch mint support
 - 2025-06-14: tweak gas limits in config
 - 2025-07-06: add tests for the allowlist
+- 2025-07-06: update license headers
