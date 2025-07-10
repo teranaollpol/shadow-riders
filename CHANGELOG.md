@@ -20,3 +20,4 @@
 - 2025-07-06: add tests for the allowlist
 - 2025-07-06: update license headers
 - 2025-07-10: fix nonce handling in mint
+- 2025-07-10: fix royalty calculation
