@@ -22,3 +22,4 @@
 - 2025-07-10: fix nonce handling in mint
 - 2025-07-10: fix royalty calculation
 - 2025-07-13: add opensea metadata fields
+- 2025-07-16: update license headers
