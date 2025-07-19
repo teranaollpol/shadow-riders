@@ -24,3 +24,4 @@
 - 2025-07-13: add opensea metadata fields
 - 2025-07-16: update license headers
 - 2025-07-16: optimize tokenURI loop
+- 2025-07-19: fix nonce handling in mint
