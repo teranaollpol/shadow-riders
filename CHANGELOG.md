@@ -26,3 +26,4 @@
 - 2025-07-16: optimize tokenURI loop
 - 2025-07-19: fix nonce handling in mint
 - 2025-07-19: bump dependency versions
+- 2025-08-05: wire up wallet connect
