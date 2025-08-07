@@ -28,3 +28,4 @@
 - 2025-07-19: bump dependency versions
 - 2025-08-05: wire up wallet connect
 - 2025-08-05: reduce contract size
+- 2025-08-07: bump dependency versions
