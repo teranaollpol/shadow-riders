@@ -30,3 +30,4 @@
 - 2025-08-05: reduce contract size
 - 2025-08-07: bump dependency versions
 - 2025-08-07: optimize tokenURI loop
+- 2025-08-08: reduce contract size
