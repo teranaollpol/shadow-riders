@@ -32,3 +32,4 @@
 - 2025-08-07: optimize tokenURI loop
 - 2025-08-08: reduce contract size
 - 2025-08-10: add CI workflow
+- 2025-08-14: document deployment steps
