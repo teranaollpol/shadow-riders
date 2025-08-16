@@ -33,3 +33,4 @@
 - 2025-08-08: reduce contract size
 - 2025-08-10: add CI workflow
 - 2025-08-14: document deployment steps
+- 2025-08-16: add frontend skeleton
