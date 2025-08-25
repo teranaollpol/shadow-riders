@@ -35,3 +35,4 @@
 - 2025-08-14: document deployment steps
 - 2025-08-16: add frontend skeleton
 - 2025-08-25: add tests for the allowlist
+- 2025-08-25: style landing page
