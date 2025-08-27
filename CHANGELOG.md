@@ -37,3 +37,4 @@
 - 2025-08-25: add tests for the allowlist
 - 2025-08-25: style landing page
 - 2025-08-25: fix royalty calculation
+- 2025-08-27: add pinata upload helper
