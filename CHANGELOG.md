@@ -40,3 +40,4 @@
 - 2025-08-27: add pinata upload helper
 - 2025-08-27: bump dependency versions
 - 2025-08-30: add metadata generation script
+- 2025-08-30: reduce contract size
