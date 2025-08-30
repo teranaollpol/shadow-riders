@@ -39,3 +39,4 @@
 - 2025-08-25: fix royalty calculation
 - 2025-08-27: add pinata upload helper
 - 2025-08-27: bump dependency versions
+- 2025-08-30: add metadata generation script
