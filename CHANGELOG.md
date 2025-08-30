@@ -41,3 +41,4 @@
 - 2025-08-27: bump dependency versions
 - 2025-08-30: add metadata generation script
 - 2025-08-30: reduce contract size
+- 2025-08-30: tweak gas limits in config
