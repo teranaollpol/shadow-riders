@@ -43,3 +43,4 @@
 - 2025-08-30: reduce contract size
 - 2025-08-30: tweak gas limits in config
 - 2025-11-02: add frontend skeleton
+- 2025-11-02: add whitelist merkle verification
