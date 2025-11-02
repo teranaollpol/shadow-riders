@@ -42,3 +42,4 @@
 - 2025-08-30: add metadata generation script
 - 2025-08-30: reduce contract size
 - 2025-08-30: tweak gas limits in config
+- 2025-11-02: add frontend skeleton
