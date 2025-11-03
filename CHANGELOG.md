@@ -45,3 +45,4 @@
 - 2025-11-02: add frontend skeleton
 - 2025-11-02: add whitelist merkle verification
 - 2025-11-02: document deployment steps
+- 2025-11-03: add initial project scaffold
