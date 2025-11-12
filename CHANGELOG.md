@@ -47,3 +47,4 @@
 - 2025-11-02: document deployment steps
 - 2025-11-03: add initial project scaffold
 - 2025-11-12: update contract compiler
+- 2025-11-12: fix nonce handling in mint
