@@ -49,3 +49,4 @@
 - 2025-11-12: update contract compiler
 - 2025-11-12: fix nonce handling in mint
 - 2025-11-13: fix nonce handling in mint
+- 2025-11-13: update README with setup instructions
