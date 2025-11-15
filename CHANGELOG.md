@@ -52,3 +52,4 @@
 - 2025-11-13: update README with setup instructions
 - 2025-11-13: improve error handling in deploy script
 - 2025-11-15: optimize tokenURI loop
+- 2025-11-15: style landing page
