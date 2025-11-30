@@ -53,3 +53,4 @@
 - 2025-11-13: improve error handling in deploy script
 - 2025-11-15: optimize tokenURI loop
 - 2025-11-15: style landing page
+- 2025-11-30: bump dependency versions
