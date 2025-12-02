@@ -56,3 +56,4 @@
 - 2025-11-30: bump dependency versions
 - 2025-11-30: add whitelist merkle verification
 - 2025-12-02: update README with setup instructions
+- 2025-12-02: add security notes
