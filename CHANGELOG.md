@@ -59,3 +59,4 @@
 - 2025-12-02: add security notes
 - 2025-12-29: update contract compiler
 - 2025-12-29: add CI workflow
+- 2025-12-29: improve error handling in deploy script
