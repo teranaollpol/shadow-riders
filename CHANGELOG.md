@@ -57,3 +57,4 @@
 - 2025-11-30: add whitelist merkle verification
 - 2025-12-02: update README with setup instructions
 - 2025-12-02: add security notes
+- 2025-12-29: update contract compiler
